@@ -1,0 +1,93 @@
+# ================================
+# Environment & Secrets
+# ================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ================================
+# Python / Flask Backend
+# ================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+instance/
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+.installed.cfg
+*.egg
+build/
+develop-eggs/
+eggs/
+parts/
+sdist/
+wheels/
+
+# ================================
+# Node / React / Vite Frontend
+# ================================
+node_modules/
+dist/
+dist-ssr/
+*.local
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ================================
+# Large Datasets, ML Models & Archives
+# ================================
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.bin
+*.npy
+*.npz
+*.parquet
+*.csv
+*.tsv
+*.sqlite
+*.db
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# ================================
+# Debug / Verification Outputs
+# ================================
+backend-back/debug_output.txt
+backend-back/debug_products.txt
+backend-back/verification_output.txt
+
+# ================================
+# IDE & OS Files
+# ================================
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
